@@ -1,0 +1,682 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+/* Estilo aplicado somente ao body via classe */
+.input-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid white;
+  padding: 5px 10px;
+}
+
+.input-container .icon-svg {
+  width: 20px;
+  height: 20px;
+  margin-right: 10px;
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
+.input-container .input-login {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  outline: none;
+  padding: 10px 0;
+}
+
+.input-container .input-login::placeholder {
+  color: #ccc;
+}
+
+.tela-login {
+  margin: 0;
+  padding: 0;
+  background: url("img/background01.jpg") no-repeat center center fixed;
+  background-size: cover;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.caixa-login {
+  background-color: rgb(0, 0, 0); /* Fundo transparente escuro */
+  border-radius: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.5); /* borda branca fina */
+  padding: 40px 30px;
+  width: 320px;
+  text-align: center;
+  color: white;
+}
+
+.titulo-login {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #888888, #ffffff);
+  -webkit-background-clip: text; /* para Chrome, Safari e Edge */
+  background-clip: text; /* para Firefox */
+  text-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  outline: none; /* remove a borda de foco */
+  box-shadow: none; /* remove sombra que pode parecer borda */
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.input-login {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid white;
+  padding: 10px 10px 10px 40px;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-login::placeholder {
+  color: #ccc;
+}
+
+/* Espaço para ícones dentro dos inputs, insira SVG ou IMG dentro de .form-group */
+.form-group svg,
+.form-group img {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  fill: white;
+  width: 20px;
+  height: 20px;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.botao-login {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 10px white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.botao-login:hover {
+  background-color: #ddd;
+  box-shadow: 0 0 20px white;
+}
+
+/* ==========================================
+   🎬 Estilo do título principal da página listar
+========================================== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #ffffff, #888888, #000000);
+  min-height: 100vh;
+}
+
+h1 {
+  display: inline-block;
+  margin: 20px auto;
+  padding: 12px 25px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #fff;
+  background: linear-gradient(135deg, #6a11cb, #2575fc, #00d2ff);
+  border-radius: 15px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.5), 0 0 20px rgba(106, 17, 203, 0.6);
+  text-align: center;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+h1:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 1), 0 0 60px rgba(255, 255, 255, 0.8);
+}
+
+/* ==========================================
+   🏛 Container principal e grid de cards
+========================================== */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 0 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==========================================
+   🎞️ Card do filme com cores vibrantes
+========================================== */
+/* Card do filme com cores vibrantes */
+.card {
+  position: relative;
+  padding: 15px 30px; /* aumento horizontal do padding */
+  background: linear-gradient(145deg, #2a2a2a, #1e1e1e);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s, border 0.3s;
+  overflow: visible; /* ALTERADO */
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #e0e0e0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 300px;
+  min-height: 480px;
+}
+
+.card .titulo {
+  background-color: transparent;
+  color: #fff;
+  padding: 8px 0;
+  font-weight: 700;
+  font-size: 1.3rem;
+  text-align: center;
+  border: 2px solid #ffffffcc; /* branco com leve transparência */
+  border-radius: 8px; /* cantos mais suaves */
+  box-shadow: 0 0 8px 2px rgba(255, 255, 255, 0.6);
+  margin-bottom: 10px;
+  pointer-events: none;
+  user-select: none;
+  transition: box-shadow 0.3s ease;
+}
+
+/* Para que a descrição ocupe o máximo e empurre o botão "Alterar" para baixo */
+.card .info.descricao {
+  flex-grow: 1; /* Faz a descrição ocupar o espaço disponível vertical */
+  text-align: left; /* Melhor alinhamento para texto */
+  margin-bottom: 15px;
+  overflow: hidden; /* Para evitar estourar o card */
+}
+
+/* Efeito hover nos cards */
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7), 0 0 20px rgb(255, 255, 255);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.imagem-container {
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.imagem-wrapper {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.imagem-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+}
+
+.imagem-wrapper .titulo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 5px;
+  background: rgba(0, 0, 0, 0.5); /* fundo escuro semi-transparente */
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  z-index: 2;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.card .titulo:hover {
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+/* 🖼️ Imagem do filme */
+.card img {
+  width: 100%;
+  height: 400px;
+  object-fit: contain; /* Teste com contain para ver se a imagem aparece */
+  border-radius: 15px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 10; /* Garantindo que a imagem do filme fique acima */
+  transform-origin: bottom center;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch; /* já está correto */
+  gap: 20px;
+  padding: 20px;
+}
+
+.card:hover img {
+  transform: scale(1.07);
+  filter: brightness(1.1);
+}
+
+.header-container {
+  position: relative;
+  display: flex;
+  justify-content: center; /* Apenas o título é centralizado */
+  align-items: center;
+  padding: 30px 40px;
+}
+
+/* Título continua centralizado normalmente */
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  margin-bottom: 30px;
+}
+
+.cabecalho > div:first-child {
+  flex-grow: 1.6; /* Ocupa um pouco mais de espaço */
+}
+
+.cabecalho > div:nth-child(3) {
+  flex-grow: 1; /* Ocupa 1x o espaço disponível */
+}
+
+.titulo-principal {
+  /* Mantenha o estilo visual */
+  background: linear-gradient(135deg, #333, #777);
+  color: #fff;
+  padding: 15px 40px;
+  border-radius: 15px;
+  font-size: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+  font-weight: bold;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.botao-adicionar {
+  /* Mantenha o estilo visual */
+  padding: 12px 25px;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 0 15px white;
+  font-size: 16px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.botao-adicionar:hover {
+  box-shadow: 0 0 20px white, 0 0 30px white;
+  transform: scale(1.05);
+}
+
+/* 📖 Informações do filme */
+.info {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.5rem;
+  color: #f1f1f1;
+  background: rgba(255, 255, 255, 0.05); /* Cor de fundo leve */
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.rotulo {
+  color: #00d2ff;
+  font-weight: 600;
+}
+
+/* ⭐ Nota do filme */
+.nota {
+  font-weight: 700;
+  margin-top: 12px;
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.card:hover::before {
+  top: -20%;
+  left: -20%;
+}
+
+/* TELA ALTERA */
+
+/* Estilo exclusivo da tela de alterar */
+.tela-alterar {
+  max-width: 700px;
+  margin: 50px auto;
+  background: #1e1e1e;
+  border: 2px solid #00dfff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 223, 255, 0.2);
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Ajuste para a linha com Ano, Nota e Duração ficarem lado a lado */
+.form-row {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.form-row .form-group {
+  flex: 1 1 calc(33.33% - 10px); /* 3 campos lado a lado iguais */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 150px; /* mínimo pra não ficar muito pequeno */
+  max-width: 220px; /* opcional, pra não ficar gigante */
+}
+
+/* Título centralizado */
+.tela-alterar h2 {
+  text-align: center;
+  color: #00dfff;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Centraliza o conteúdo do form */
+.tela-alterar form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Linhas para grupos de campos */
+.tela-alterar .row {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+}
+
+.tela-alterar .row .form-group {
+  flex: 1 1 40%;
+  min-width: 250px;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* <-- Este é o ponto importante */
+}
+
+/* Campos lado a lado com largura igual */
+.tela-alterar .form-group {
+  flex: 1 1 calc(50% - 10px); /* 50% da largura menos o gap */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 200px;
+  max-width: 320px;
+}
+
+/* Campos que ocupam a linha toda */
+.tela-alterar .form-group-full {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Rótulos */
+.tela-alterar label {
+  color: #f1f1f1;
+  font-weight: bold;
+  margin-bottom: 6px;
+  text-align: center;
+  width: 280px; /* mesma largura que os inputs */
+}
+
+/* Aumentar a largura dos campos específicos */
+#titulo,
+#genero,
+#diretor,
+#imagem {
+  max-width: 640px; /* ou o valor desejado */
+  width: 100%;
+}
+
+/* Inputs e textareas */
+.tela-alterar input,
+.tela-alterar textarea {
+  width: 100%;
+  max-width: 280px; /* Isso limita a largura máxima */
+  padding: 10px;
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+}
+/* Estilo do textarea */
+.tela-alterar textarea {
+  max-width: 660px; /* ocupa toda largura para descrição */
+}
+
+/* Foco no input */
+.tela-alterar input:focus,
+.tela-alterar textarea:focus {
+  border-color: #00dfff;
+  outline: none;
+}
+
+/* Erros */
+.tela-alterar .erro {
+  color: #e63946;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Botão */
+.tela-alterar button {
+  margin-top: 20px;
+  width: 100%;
+  max-width: 280px;
+  background-color: #00dfff;
+  color: black;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover no botão */
+.tela-alterar button:hover {
+  background-color: #00b8cc;
+}
+
+/* Responsivo para telas menores */
+@media (max-width: 600px) {
+  .tela-alterar .form-group {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  .tela-alterar input,
+  .tela-alterar textarea {
+    max-width: 100%;
+  }
+}
+
+/* Tela de Adicionar Filmes */
+
+/* ======================
+   FORMULÁRIO ESTILIZADO
+   ====================== */
+
+.form-filme-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #111, #333);
+  padding: 20px;
+}
+
+.form-filme-box {
+  background-color: #1a1a1a;
+  border: 2px solid #a259ff; /* Roxo neon */
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 600px;
+  color: #fff;
+  box-shadow: 0 0 20px #a259ff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.form-filme-titulo {
+  text-align: center;
+  color: #a259ff;
+  margin-bottom: 20px;
+}
+
+.form-filme-box label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #ccc;
+}
+
+.form-filme-box input,
+.form-filme-box select,
+.form-filme-box textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background-color: #2a2a2a;
+  color: #fff;
+  font-size: 14px;
+  transition: 0.3s border;
+}
+
+.form-filme-box input:focus,
+.form-filme-box select:focus,
+.form-filme-box textarea:focus {
+  outline: none;
+  border-color: #a259ff;
+  box-shadow: 0 0 5px #a259ff;
+}
+
+.form-filme-box textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.form-filme-botao {
+  background-color: #a259ff;
+  border: none;
+  padding: 12px 20px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-top: 25px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s background;
+}
+
+.form-filme-botao:hover {
+  background-color: #8f3dff;
+}
+
+.btn-alterar {
+  background-color: #6a11cb; /* roxo vibrante */
+  color: white; /* texto branco para contraste */
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  border: none;
+  position: relative;
+  z-index: 10;
+  font-size: 16px;
+  min-width: 100px;
+}
+
+.btn-alterar:hover {
+  background-color: #520db8; /* roxo mais escuro no hover */
+  color: white;
+}
+
+.btn-excluir {
+  background-color: #e74c3c; /* vermelho */
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 16px;
+  min-width: 100px;
+  position: relative;
+  z-index: 10;
+}
+
+.btn-excluir:hover {
+  background-color: #c0392b; /* vermelho escuro no hover */
+}
+
+/* Container para deixar os botões lado a lado com espaço entre eles */
+.acoes-filme {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}

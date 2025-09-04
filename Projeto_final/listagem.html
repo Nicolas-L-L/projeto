@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lista de Filmes</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cabecalho">
+      <div></div>
+      <h1 class="titulo-principal">🎬 Lista de Filmes</h1>
+      <div></div>
+      <a href="adicionar.html" class="botao-adicionar">Adicionar Filme</a>
+    </div>
+
+    <!-- Container que o JS vai popular com os filmes -->
+    <div class="container" id="lista-filmes"></div>
+
+    <!-- Modal de Sucesso -->
+    <div id="sucessoModal" class="modal-sucesso" style="display: none">
+      <div class="modal-conteudo">
+        <p>Alterações concluídas.</p>
+        <button id="btn-fechar-modal">OK</button>
+      </div>
+    </div>
+
+    <script src="js.lista.js"></script>
+  </body>
+</html>
